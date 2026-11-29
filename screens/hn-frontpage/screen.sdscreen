@@ -1,0 +1,53 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "hn-frontpage",
+  "name": "Hacker News 首页",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "纯 .sdscreen 直连 Hacker News 首页热榜（零代码扩展，全版本通用）",
+  "tags": [
+    "news",
+    "hn",
+    "http"
+  ],
+  "size": {
+    "widthM": 0.92,
+    "heightM": 0.32
+  },
+  "sources": {
+    "hn": {
+      "type": "http",
+      "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=5",
+      "intervalSecs": 600,
+      "headers": {
+        "Accept": "application/json"
+      }
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 4,
+    "children": [
+      {
+        "type": "text",
+        "text": "HACKER NEWS · TOP 5",
+        "size": 10,
+        "tone": "g48"
+      },
+      {
+        "type": "text",
+        "text": "▲{{hn.hits.0.points}} {{hn.hits.0.title | truncate:26}}",
+        "size": 12,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "list",
+        "items": "{{hn.hits}}",
+        "itemText": "▲{{item.points}} {{item.title | truncate:24}}"
+      }
+    ]
+  }
+}

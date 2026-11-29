@@ -1,5 +1,81 @@
 [
   {
+    "id": "countdown-board",
+    "name": "倒计时看板",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "目标日期倒数与快速计时器看板：置顶大字倒数 + 多事件列表一览",
+    "tags": [
+      "countdown",
+      "timer",
+      "schedule"
+    ],
+    "sha256": "1afac2915d7f93b86910e309ff408b1d25a6a31e9cedc4926c4f27bcc85be112",
+    "path": "screens/countdown-board/screen.sdscreen",
+    "preview": "screens/countdown-board/preview.png"
+  },
+  {
+    "id": "hn-frontpage",
+    "name": "Hacker News 首页",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "纯 .sdscreen 直连 Hacker News 首页热榜（零代码扩展，全版本通用）",
+    "tags": [
+      "news",
+      "hn",
+      "http"
+    ],
+    "sha256": "88a836a957b031fa5c52d3c2b8068c3661f60f9fb82d1b8d0e3c4a043adbb932",
+    "path": "screens/hn-frontpage/screen.sdscreen",
+    "preview": "screens/hn-frontpage/preview.png"
+  },
+  {
+    "id": "hot-news-ticker",
+    "name": "热搜资讯看板",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "聚合 AIHOT (aihot.news)、Hacker News、V2EX 与自定义 RSS 的实时科技热搜头条",
+    "tags": [
+      "news",
+      "aihot",
+      "hn",
+      "v2ex"
+    ],
+    "sha256": "bd86b0077203651d11423f8740e02cdaea81bff1866678d126df4b2f1cf7a4ed",
+    "path": "screens/hot-news-ticker/screen.sdscreen",
+    "preview": "screens/hot-news-ticker/preview.png"
+  },
+  {
+    "id": "pomodoro-focus",
+    "name": "番茄专注条",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "紧凑番茄钟 HUD：专注/休息阶段、大字倒计时、轮次进度条，配合内置番茄钟实时联动",
+    "tags": [
+      "pomodoro",
+      "focus",
+      "timer"
+    ],
+    "sha256": "df20d4f21584fc2f20f48236fa186d3bb15db4c733aa2e341c4e6ed63054a2b3",
+    "path": "screens/pomodoro-focus/screen.sdscreen",
+    "preview": "screens/pomodoro-focus/preview.png"
+  },
+  {
+    "id": "retro-desk-clock",
+    "name": "复古机械台钟",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "极简单绿复古台钟：实时时分秒大字、日期星期与机芯走针样式指示",
+    "tags": [
+      "clock",
+      "retro",
+      "mechanical"
+    ],
+    "sha256": "48e8f4ebcfda5964cf7f11fd4e0f8c029f99b1a4e7370a5b4e2afff8af844634",
+    "path": "screens/retro-desk-clock/screen.sdscreen",
+    "preview": "screens/retro-desk-clock/preview.png"
+  },
+  {
     "id": "system-glance",
     "name": "系统一览",
     "author": "EazyLee30",

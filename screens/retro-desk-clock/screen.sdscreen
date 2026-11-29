@@ -1,0 +1,53 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "retro-desk-clock",
+  "name": "复古机械台钟",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "极简单绿复古台钟：实时时分秒大字、日期星期与机芯走针样式指示",
+  "tags": [
+    "clock",
+    "retro",
+    "mechanical"
+  ],
+  "size": {
+    "widthM": 0.78,
+    "heightM": 0.3
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    },
+    "retro_clock": {
+      "type": "retro_clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "MECHANICAL · {{retro_clock.style | upper}}",
+        "size": 10,
+        "tone": "g48"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}:{{clock.ss}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}} · {{retro_clock.motion | upper}}",
+        "size": 12,
+        "tone": "g72"
+      }
+    ]
+  }
+}

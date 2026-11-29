@@ -1,0 +1,43 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "hot-news-ticker",
+  "name": "热搜资讯看板",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "聚合 AIHOT (aihot.news)、Hacker News、V2EX 与自定义 RSS 的实时科技热搜头条",
+  "tags": [
+    "news",
+    "aihot",
+    "hn",
+    "v2ex"
+  ],
+  "size": {
+    "widthM": 0.96,
+    "heightM": 0.28
+  },
+  "sources": {
+    "news": {
+      "type": "news"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 4,
+    "children": [
+      {
+        "type": "text",
+        "text": "[{{news.items.0.source}}] {{news.items.0.title | truncate:28}}",
+        "size": 12,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "list",
+        "items": "{{news.items}}",
+        "itemText": "[{{item.source}}] {{item.title | truncate:24}}"
+      }
+    ]
+  }
+}

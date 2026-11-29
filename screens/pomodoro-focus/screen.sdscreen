@@ -1,0 +1,59 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "pomodoro-focus",
+  "name": "番茄专注条",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "紧凑番茄钟 HUD：专注/休息阶段、大字倒计时、轮次进度条，配合内置番茄钟实时联动",
+  "tags": [
+    "pomodoro",
+    "focus",
+    "timer"
+  ],
+  "size": {
+    "widthM": 0.76,
+    "heightM": 0.28
+  },
+  "sources": {
+    "pomodoro": {
+      "type": "pomodoro"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "children": [
+      {
+        "type": "row",
+        "gap": 8,
+        "align": "center",
+        "children": [
+          {
+            "type": "text",
+            "text": "{{pomodoro.phaseTag}} · {{pomodoro.label}}",
+            "size": 12,
+            "tone": "g72",
+            "flex": 1
+          },
+          {
+            "type": "text",
+            "text": "#{{pomodoro.cycleIndex}}/{{pomodoro.cyclesBeforeLong}}",
+            "size": 10,
+            "tone": "g48"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "{{pomodoro.displayTime}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "bar",
+        "value": "{{pomodoro.progress}}",
+        "segments": 20
+      }
+    ]
+  }
+}

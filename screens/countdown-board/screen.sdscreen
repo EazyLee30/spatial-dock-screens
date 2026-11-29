@@ -1,0 +1,48 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "countdown-board",
+  "name": "倒计时看板",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "目标日期倒数与快速计时器看板：置顶大字倒数 + 多事件列表一览",
+  "tags": [
+    "countdown",
+    "timer",
+    "schedule"
+  ],
+  "size": {
+    "widthM": 0.82,
+    "heightM": 0.3
+  },
+  "sources": {
+    "countdown": {
+      "type": "countdown"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 5,
+    "children": [
+      {
+        "type": "text",
+        "text": "COUNTDOWN · {{countdown.activeTitle}}",
+        "size": 12,
+        "tone": "g72"
+      },
+      {
+        "type": "text",
+        "text": "{{countdown.activeDisplay}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "list",
+        "items": "{{countdown.items}}",
+        "itemText": "{{item.title}} · {{item.display}}"
+      }
+    ]
+  }
+}
