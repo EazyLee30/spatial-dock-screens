@@ -213,21 +213,6 @@
     "preview": "screens/voxel-snowman/preview.png"
   },
   {
-    "id": "weather-3d-diorama",
-    "name": "3D 具象天气雕塑",
-    "author": "EazyLee30",
-    "version": "1.0.0",
-    "description": "搭配 SpatialDock Sprite-Stacking 3D 体素天气雕塑与 12 小时温度走势及三日预报",
-    "tags": [
-      "weather",
-      "3d",
-      "sprite-stack"
-    ],
-    "sha256": "0703d498bb081d3411c75375622c3d69be2a182ff8aae49f8ed8567869d72337",
-    "path": "screens/weather-3d-diorama/screen.sdscreen",
-    "preview": "screens/weather-3d-diorama/preview.png"
-  },
-  {
     "id": "weather-capsule",
     "name": "极简天气胶囊",
     "author": "SpatialDock",
@@ -242,21 +227,6 @@
     "sha256": "31468a9322ad8b38bd7fee76324d9a9751ede619e21e77b0e222a6647808c60c",
     "path": "screens/weather-capsule/screen.sdscreen",
     "preview": "screens/weather-capsule/preview.png"
-  },
-  {
-    "id": "weather-spatial-window",
-    "name": "空间模拟天气窗",
-    "author": "EazyLee30",
-    "version": "1.0.0",
-    "description": "模拟十字格窗/拱形天窗/落地宽窗，实时透视窗外 3D 天气、滑落雨滴与窗台积雪",
-    "tags": [
-      "weather",
-      "window",
-      "3d"
-    ],
-    "sha256": "312bee49c849c2d71b92db8ff650d77ba43aebf237485079d6103bd041f03413",
-    "path": "screens/weather-spatial-window/screen.sdscreen",
-    "preview": "screens/weather-spatial-window/preview.png"
   },
   {
     "id": "weather-strip",
@@ -316,21 +286,6 @@
     "sha256": "22822611b22e454754b0124528563170b20e610ae8be6e909b3984f1256e5779",
     "path": "screens/world-time/screen.sdscreen",
     "preview": "screens/world-time/preview.png"
-  },
-  {
-    "id": "world-time-globe",
-    "name": "全球世界时间",
-    "author": "EazyLee30",
-    "version": "1.0.0",
-    "description": "全球多时区实时世界时间看板：主城大字时钟、25 城自动夏令时与昼夜晨昏线模式",
-    "tags": [
-      "world-time",
-      "clock",
-      "timezone"
-    ],
-    "sha256": "60e70a848e986bcdc3de49767ce2be9a066c48e1807319c5cb05b40617e57dfc",
-    "path": "screens/world-time-globe/screen.sdscreen",
-    "preview": "screens/world-time-globe/preview.png"
   },
   {
     "id": "xmas-tree-anatomy",
