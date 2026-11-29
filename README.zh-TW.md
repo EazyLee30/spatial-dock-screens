@@ -42,6 +42,9 @@ python3 skills/spatialdock-widget/scripts/spatialdock_widget.py upload   my-widg
 | [`system-glance`](screens/system-glance) | 單塊螢幕 | 大字時鐘、CPU % 與 30 點曲線、記憶體及即時網速 | [在 Gallery 查看](https://spatial-dock.eazylee.si/gallery?q=system-glance) |
 | [`todo-top3`](screens/todo-top3) | 單塊螢幕 | 精簡列出前三項高優先順序待辦 | [在 Gallery 查看](https://spatial-dock.eazylee.si/gallery?q=todo-top3) |
 | [`weather-strip`](screens/weather-strip) | 單塊螢幕 | Open-Meteo 即時氣溫與 6 小時走勢折線 | [在 Gallery 查看](https://spatial-dock.eazylee.si/gallery?q=weather-strip) |
+| [`world-time-globe`](screens/world-time-globe) | 單塊螢幕 | 全球多時區世界時鐘：主城大字、25 城自動夏令時與晝夜晨昏線模式 | [在 Gallery 查看](https://spatial-dock.eazylee.si/gallery?q=world-time-globe) |
+| [`weather-3d-diorama`](screens/weather-3d-diorama) | 單塊螢幕 | Sprite-Stacking 3D 體素天氣雕塑、12 小時溫度走勢與三日預報 | [在 Gallery 查看](https://spatial-dock.eazylee.si/gallery?q=weather-3d-diorama) |
+| [`weather-spatial-window`](screens/weather-spatial-window) | 單塊螢幕 | 空間模擬十字格窗/拱形天窗/落地寬窗，即時透視窗外 3D 天氣與雨雪 | [在 Gallery 查看](https://spatial-dock.eazylee.si/gallery?q=weather-spatial-window) |
 
 歡迎把你搭配好的工作空間範本或小工具分享到社群交流展示！
 

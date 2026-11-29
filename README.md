@@ -42,6 +42,9 @@ python3 skills/spatialdock-widget/scripts/spatialdock_widget.py upload   my-widg
 | [`system-glance`](screens/system-glance) | Screen | Live clock, CPU % + sparkline, RAM & network TX/RX | [Browse Screen](https://spatial-dock.eazylee.si/gallery?q=system-glance) |
 | [`todo-top3`](screens/todo-top3) | Screen | Top 3 priority todos in a compact peripheral wing | [Browse Screen](https://spatial-dock.eazylee.si/gallery?q=todo-top3) |
 | [`weather-strip`](screens/weather-strip) | Screen | Open-Meteo temperature & 6-hour sparkline | [Browse Screen](https://spatial-dock.eazylee.si/gallery?q=weather-strip) |
+| [`world-time-globe`](screens/world-time-globe) | Screen | Multi-timezone world clock with 25-city auto DST & solar horizon mode | [Browse Screen](https://spatial-dock.eazylee.si/gallery?q=world-time-globe) |
+| [`weather-3d-diorama`](screens/weather-3d-diorama) | Screen | Sprite-Stacking 3D voxel weather sculpture with 12-hour trend & 3-day forecast | [Browse Screen](https://spatial-dock.eazylee.si/gallery?q=weather-3d-diorama) |
+| [`weather-spatial-window`](screens/weather-spatial-window) | Screen | Simulated casement/arch/panorama spatial window with live 3D weather, rain streaks & sill snow | [Browse Screen](https://spatial-dock.eazylee.si/gallery?q=weather-spatial-window) |
 
 ### Share your own screen or template
 
