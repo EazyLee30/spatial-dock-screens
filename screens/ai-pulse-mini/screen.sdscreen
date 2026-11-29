@@ -1,0 +1,86 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "ai-pulse-mini",
+  "name": "AI Pulse 简报",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "紧凑条形 HUD：同时盯着 Codex 与 Claude Code 的 5 小时剩余额度与重置倒计时",
+  "tags": [
+    "agents",
+    "codex",
+    "claude"
+  ],
+  "size": {
+    "widthM": 0.9,
+    "heightM": 0.24
+  },
+  "sources": {
+    "agents": {
+      "type": "agents"
+    },
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "row",
+    "gap": 8,
+    "align": "center",
+    "children": [
+      {
+        "type": "icon",
+        "icon": "codex"
+      },
+      {
+        "type": "column",
+        "gap": 2,
+        "flex": 1,
+        "children": [
+          {
+            "type": "text",
+            "text": "CODEX 5H · {{agents.codex.fiveHour.resetsAt | countdown}}",
+            "size": 10,
+            "tone": "g48"
+          },
+          {
+            "type": "text",
+            "text": "{{agents.codex.fiveHour.usedPercent | percent}}",
+            "size": 24,
+            "tone": "g100"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "column",
+        "gap": 2,
+        "flex": 1,
+        "children": [
+          {
+            "type": "text",
+            "text": "CLAUDE 5H · {{agents.claude.fiveHour.resetsAt | countdown}}",
+            "size": 10,
+            "tone": "g48"
+          },
+          {
+            "type": "text",
+            "text": "{{agents.claude.fiveHour.usedPercent | percent}}",
+            "size": 24,
+            "tone": "g100"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 12,
+        "tone": "g72"
+      }
+    ]
+  }
+}

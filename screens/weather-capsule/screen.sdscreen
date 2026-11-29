@@ -1,0 +1,43 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "weather-capsule",
+  "name": "极简天气胶囊",
+  "author": "SpatialDock",
+  "version": "1.0.0",
+  "description": "独立极简圆角胶囊条，以 2D 像素气象图标、核心气温与风速高低温呈现实时天气",
+  "tags": [
+    "weather",
+    "capsule",
+    "minimal",
+    "builtin"
+  ],
+  "size": {
+    "widthM": 0.76,
+    "heightM": 0.22
+  },
+  "sources": {
+    "weather": {
+      "type": "weather"
+    }
+  },
+  "root": {
+    "type": "row",
+    "gap": 8,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "{{weather.tempC | round}}°",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "{{weather.city}} · {{weather.textZh}}",
+        "size": 12,
+        "tone": "g72",
+        "flex": 1
+      }
+    ]
+  }
+}

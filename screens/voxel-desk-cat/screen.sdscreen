@@ -2,15 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "voxel-desk-cat",
   "name": "像素招财桌宠",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "3D体素堆叠招财三花桌宠猫，坐垫、招财爪、金铃铛与翘尾实时旋转",
   "tags": [
     "voxel",
     "sprite-stack",
     "cozy",
-    "cat",
-    "craft"
+    "cat"
   ],
   "size": {
     "widthM": 0.52,

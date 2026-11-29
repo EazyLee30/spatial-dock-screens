@@ -5,16 +5,54 @@
   "author": "EazyLee30",
   "version": "1.0.0",
   "description": "CPU、内存与网络",
-  "tags": ["system"],
-  "size": { "widthM": 0.9, "heightM": 0.22 },
-  "sources": { "sys": { "type": "system" }, "clock": { "type": "clock" } },
+  "tags": [
+    "system"
+  ],
+  "size": {
+    "widthM": 0.9,
+    "heightM": 0.22
+  },
+  "sources": {
+    "sys": {
+      "type": "system"
+    },
+    "clock": {
+      "type": "clock"
+    }
+  },
   "root": {
-    "type": "row", "gap": 8, "children": [
-      { "type": "text", "text": "{{clock.hh}}:{{clock.mm}}", "size": 24, "tone": "g100" },
-      { "type": "metric", "label": "CPU", "value": "{{sys.cpuPercent | round}}", "unit": "%" },
-      { "type": "spark", "values": "{{sys.cpuHistory}}", "flex": 1 },
-      { "type": "metric", "label": "MEM", "value": "{{sys.memUsedBytes | bytes}}" },
-      { "type": "text", "text": "↓{{sys.netRxBps | bytes}} ↑{{sys.netTxBps | bytes}}", "size": 10, "tone": "g48", "visibleIf": "{{sys.netRxBps}}" }
+    "type": "row",
+    "gap": 8,
+    "children": [
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "metric",
+        "label": "CPU",
+        "value": "{{sys.cpuPercent | round}}",
+        "unit": "%"
+      },
+      {
+        "type": "spark",
+        "values": "{{sys.cpuHistory}}",
+        "flex": 1
+      },
+      {
+        "type": "metric",
+        "label": "MEM",
+        "value": "{{sys.memUsedBytes | bytes}}"
+      },
+      {
+        "type": "text",
+        "text": "↓{{sys.netRxBps | bytes}} ↑{{sys.netTxBps | bytes}}",
+        "size": 10,
+        "tone": "g48",
+        "visibleIf": "{{sys.netRxBps}}"
+      }
     ]
   }
 }

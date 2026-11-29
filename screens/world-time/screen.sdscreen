@@ -1,0 +1,62 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "world-time",
+  "name": "世界时间",
+  "author": "SpatialDock",
+  "version": "1.0.0",
+  "description": "多城市实时世界时钟，支持城市卡阵、昼夜晨昏线与极简横带",
+  "tags": [
+    "clock",
+    "world",
+    "builtin"
+  ],
+  "size": {
+    "widthM": 0.96,
+    "heightM": 0.34
+  },
+  "sources": {
+    "world_time": {
+      "type": "world_time"
+    }
+  },
+  "root": {
+    "type": "row",
+    "gap": 10,
+    "align": "center",
+    "children": [
+      {
+        "type": "column",
+        "gap": 4,
+        "children": [
+          {
+            "type": "text",
+            "text": "{{world_time.cities.0.name}} {{world_time.cities.0.code}}",
+            "size": 12,
+            "tone": "g72"
+          },
+          {
+            "type": "text",
+            "text": "{{world_time.cities.0.timeText}}",
+            "size": 24,
+            "tone": "g100"
+          },
+          {
+            "type": "text",
+            "text": "{{world_time.cities.0.dateText}}",
+            "size": 10,
+            "tone": "g48"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "list",
+        "items": "{{world_time.cities}}",
+        "itemText": "{{item.code}} {{item.name}} {{item.timeText}} ({{item.dateText}})",
+        "flex": 1
+      }
+    ]
+  }
+}

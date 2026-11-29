@@ -4,7 +4,8 @@
 
 ![像素招财桌宠](preview.png)
 
-- **视觉工艺**：Sprite-Stacking（24×24×26 切片）
-- **数据源**：`clock`（眼镜本地时钟驱动实时动画，零网络依赖）
+- **数据源**：`clock` (`clock`)
 - **默认尺寸**：`0.52 × 0.52 m`
-- **作者**：EazyLee30
+- **版本**：`v1.0.0`
+- **作者**：SpatialDock
+- **标签**：`#voxel` `#sprite-stack` `#cozy` `#cat`

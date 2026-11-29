@@ -1,49 +1,64 @@
 [
   {
+    "id": "ai-pulse-mini",
+    "name": "AI Pulse 简报",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "紧凑条形 HUD：同时盯着 Codex 与 Claude Code 的 5 小时剩余额度与重置倒计时",
+    "tags": [
+      "agents",
+      "codex",
+      "claude"
+    ],
+    "sha256": "94f36b86f1cc401e7d2446b28394af7c665dd68859b9cf52dfef310129327b71",
+    "path": "screens/ai-pulse-mini/screen.sdscreen",
+    "preview": "screens/ai-pulse-mini/preview.png"
+  },
+  {
     "id": "anatomy-metronome",
     "name": "机械节拍摆仪",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "等轴测机械擒纵节拍摆仪，滑动配重实时调节摆频与节拍脉动",
     "tags": [
       "anatomy",
       "metronome",
       "kinetic",
-      "craft"
+      "builtin"
     ],
-    "sha256": "b627ac735ce4811eb3e1c786fd64e25b0b1296e1d22f84151bd97a8a5e71fa4b",
+    "sha256": "20303c931a552a115a7e918c60ffab8e06b3c1e8eba7d3ea8f6f71c60cc3b95e",
     "path": "screens/anatomy-metronome/screen.sdscreen",
     "preview": "screens/anatomy-metronome/preview.png"
   },
   {
     "id": "anatomy-musicbox",
     "name": "机械雪球八音盒",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "等轴测发条八音盒与齿轮联动微缩雪球转台，针筒拨齿同步律动",
     "tags": [
       "anatomy",
       "musicbox",
       "kinetic",
-      "craft"
+      "builtin"
     ],
-    "sha256": "e7bb3da6fd08a69f04f4f0849a99431537f692d111196ab476ffe8aaf82a5824",
+    "sha256": "424c8f43b19781027549672318c15987cb9e2a96777403ca14d7a36ba6ea5372",
     "path": "screens/anatomy-musicbox/screen.sdscreen",
     "preview": "screens/anatomy-musicbox/preview.png"
   },
   {
     "id": "anatomy-orrery",
     "name": "精密浑天仪",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "桌面发条浑天仪：三层同轴齿轮组驱动水星、地月与土星光环谐波公转",
     "tags": [
       "anatomy",
       "orrery",
       "astronomy",
-      "craft"
+      "builtin"
     ],
-    "sha256": "7c702aca534f4f5d3d6c9ccd712b2d950cba517f2a574f80d2f732082093386b",
+    "sha256": "0a73e9462eda350293df04f531b9cbc3ccab9d051bb7bd5f34ccb41b85262aa2",
     "path": "screens/anatomy-orrery/screen.sdscreen",
     "preview": "screens/anatomy-orrery/preview.png"
   },
@@ -132,7 +147,7 @@
     "tags": [
       "system"
     ],
-    "sha256": "304ff09a82d3bd9007e59e0accc42d760587bd1e58092948c6cfb6b51f8e9201",
+    "sha256": "58ddd44aadd55df0c6e8f607e87bd6c25121ad62fdd52dbb592c52f2780ee137",
     "path": "screens/system-glance/screen.sdscreen",
     "preview": "screens/system-glance/preview.png"
   },
@@ -145,89 +160,73 @@
     "tags": [
       "todo"
     ],
-    "sha256": "f9d0ec6b4d035acc35a0f4885087f3f91c79f9301aabc9ee79495d12b7272c17",
+    "sha256": "95faea517d392e346b79d69954a2e411f1fee982c17d6a0ad21cd63885e8a417",
     "path": "screens/todo-top3/screen.sdscreen",
     "preview": "screens/todo-top3/preview.png"
   },
   {
     "id": "voxel-desk-cat",
     "name": "像素招财桌宠",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "3D体素堆叠招财三花桌宠猫，坐垫、招财爪、金铃铛与翘尾实时旋转",
     "tags": [
       "voxel",
       "sprite-stack",
       "cozy",
-      "cat",
-      "craft"
+      "cat"
     ],
-    "sha256": "7819e7235b6ceba63b93e1bb86ef6dcd21875ee70085c0c5dc8159ffcc98cbd5",
+    "sha256": "33b929c8da897970432becb125b7deaf22ee0c0acb0f8622570ab71a8565fb51",
     "path": "screens/voxel-desk-cat/screen.sdscreen",
     "preview": "screens/voxel-desk-cat/preview.png"
   },
   {
     "id": "voxel-fireplace",
     "name": "像素暖炉篝火",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "3D体素堆叠像素篝火暖炉，石环、交叉木柴与摇曳火星实时旋转",
     "tags": [
       "voxel",
       "sprite-stack",
       "cozy",
-      "fireplace",
-      "craft"
+      "fireplace"
     ],
-    "sha256": "b46e9f713d8d8fab51936a0e6ac980741bc011913c07d43d842577d447be14b5",
+    "sha256": "9d5abd7f19a62a0fc3bdd95d521b1b433c96f218100bf783397023e4f77b67cd",
     "path": "screens/voxel-fireplace/screen.sdscreen",
     "preview": "screens/voxel-fireplace/preview.png"
   },
   {
     "id": "voxel-snowman",
     "name": "像素堆叠雪人",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "Sprite-Stacking 3D 旋转像素雪人与飘雪摆件",
     "tags": [
       "decor",
       "sprite-stack",
       "fun",
-      "craft"
+      "builtin"
     ],
-    "sha256": "2c20050c6ee154850abb40765c7c4955725413dcb6c3141f234ac937423dd86b",
+    "sha256": "3fbb2fbc5626db464d10948ccf808d82cb78daffcc8a45092ad3db6755824b9b",
     "path": "screens/voxel-snowman/screen.sdscreen",
     "preview": "screens/voxel-snowman/preview.png"
   },
   {
-    "id": "weather-3d-diorama",
-    "name": "3D 具象天气雕塑",
-    "author": "EazyLee30",
+    "id": "weather-capsule",
+    "name": "极简天气胶囊",
+    "author": "SpatialDock",
     "version": "1.0.0",
-    "description": "搭配 SpatialDock Sprite-Stacking 3D 体素天气雕塑与 12 小时温度走势及三日预报",
+    "description": "独立极简圆角胶囊条，以 2D 像素气象图标、核心气温与风速高低温呈现实时天气",
     "tags": [
       "weather",
-      "3d",
-      "sprite-stack"
+      "capsule",
+      "minimal",
+      "builtin"
     ],
-    "sha256": "0703d498bb081d3411c75375622c3d69be2a182ff8aae49f8ed8567869d72337",
-    "path": "screens/weather-3d-diorama/screen.sdscreen",
-    "preview": "screens/weather-3d-diorama/preview.png"
-  },
-  {
-    "id": "weather-spatial-window",
-    "name": "空间模拟天气窗",
-    "author": "EazyLee30",
-    "version": "1.0.0",
-    "description": "模拟十字格窗/拱形天窗/落地宽窗，实时透视窗外 3D 天气、滑落雨滴与窗台积雪",
-    "tags": [
-      "weather",
-      "window",
-      "3d"
-    ],
-    "sha256": "312bee49c849c2d71b92db8ff650d77ba43aebf237485079d6103bd041f03413",
-    "path": "screens/weather-spatial-window/screen.sdscreen",
-    "preview": "screens/weather-spatial-window/preview.png"
+    "sha256": "31468a9322ad8b38bd7fee76324d9a9751ede619e21e77b0e222a6647808c60c",
+    "path": "screens/weather-capsule/screen.sdscreen",
+    "preview": "screens/weather-capsule/preview.png"
   },
   {
     "id": "weather-strip",
@@ -238,54 +237,85 @@
     "tags": [
       "weather"
     ],
-    "sha256": "bc1e0c9404c1bfa8007567a80e70bd748191ab857698f9c880e1c183a81b130e",
+    "sha256": "b2442b569374f4d05943c3e3862f52db1bd3de39fe9950b263212c4c373a5a45",
     "path": "screens/weather-strip/screen.sdscreen",
     "preview": "screens/weather-strip/preview.png"
   },
   {
-    "id": "world-time-globe",
-    "name": "全球世界时间",
-    "author": "EazyLee30",
+    "id": "weather-voxel",
+    "name": "3D 体素天气",
+    "author": "SpatialDock",
     "version": "1.0.0",
-    "description": "全球多时区实时世界时间看板：主城大字时钟、25 城自动夏令时与昼夜晨昏线模式",
+    "description": "独立 Sprite-Stacking 3D 体素气象雕塑，支持头部视差旋转与雨雪雷暴粒子",
     "tags": [
-      "world-time",
-      "clock",
-      "timezone"
+      "weather",
+      "3d",
+      "sprite-stack",
+      "builtin"
     ],
-    "sha256": "60e70a848e986bcdc3de49767ce2be9a066c48e1807319c5cb05b40617e57dfc",
-    "path": "screens/world-time-globe/screen.sdscreen",
-    "preview": "screens/world-time-globe/preview.png"
+    "sha256": "5bb1bcfea67bd4441e0571b463258352f39347afb2d00b20aa1dcd47983cd8c4",
+    "path": "screens/weather-voxel/screen.sdscreen",
+    "preview": "screens/weather-voxel/preview.png"
+  },
+  {
+    "id": "weather-window",
+    "name": "模拟天气窗",
+    "author": "SpatialDock",
+    "version": "1.0.0",
+    "description": "独立空间建筑模拟窗（十字格窗 / 拱形天窗 / 落地宽窗），呈现纯 2D 窗外天象与雨雪光影",
+    "tags": [
+      "weather",
+      "window",
+      "builtin"
+    ],
+    "sha256": "23d0a27eb55cbfb272f1689a5002bc6c819507fee4d1e7ea0f2977fa9b9be1d8",
+    "path": "screens/weather-window/screen.sdscreen",
+    "preview": "screens/weather-window/preview.png"
+  },
+  {
+    "id": "world-time",
+    "name": "世界时间",
+    "author": "SpatialDock",
+    "version": "1.0.0",
+    "description": "多城市实时世界时钟，支持城市卡阵、昼夜晨昏线与极简横带",
+    "tags": [
+      "clock",
+      "world",
+      "builtin"
+    ],
+    "sha256": "22822611b22e454754b0124528563170b20e610ae8be6e909b3984f1256e5779",
+    "path": "screens/world-time/screen.sdscreen",
+    "preview": "screens/world-time/preview.png"
   },
   {
     "id": "xmas-tree-anatomy",
     "name": "精密机械圣诞树",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "四层精密车削金属圣诞树仪：蜗轮转盘、发光五角星顶饰与相位转速表",
     "tags": [
       "anatomy",
       "holiday",
       "clockwork",
-      "craft"
+      "builtin"
     ],
-    "sha256": "c053c332b7932cbae905b26d9c982ebdf9c19649fb3132ceb2ea4ec02ed8ee4e",
+    "sha256": "935e37ee7abf0587c2e488835d43a548e700eef0c8107f3127832ff359bdc873",
     "path": "screens/xmas-tree-anatomy/screen.sdscreen",
     "preview": "screens/xmas-tree-anatomy/preview.png"
   },
   {
     "id": "xmas-tree-voxel",
     "name": "像素圣诞树",
-    "author": "EazyLee30",
+    "author": "SpatialDock",
     "version": "1.0.0",
     "description": "Sprite-Stacking 3D 切片堆叠像素圣诞树，支持旋转与彩灯闪烁",
     "tags": [
       "decor",
       "sprite-stack",
       "xmas",
-      "craft"
+      "builtin"
     ],
-    "sha256": "ce3fa5b3435a931a640ee28773ad8f6c632ea34ae991fb30d90edc9a3f9aa32a",
+    "sha256": "8bf66791de8bfeb6e03f34d442c92eda106ae3612f8bf42a6108a5423668fda5",
     "path": "screens/xmas-tree-voxel/screen.sdscreen",
     "preview": "screens/xmas-tree-voxel/preview.png"
   }

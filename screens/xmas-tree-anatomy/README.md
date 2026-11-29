@@ -4,7 +4,8 @@
 
 ![精密机械圣诞树](preview.png)
 
-- **视觉工艺**：wheresryan22/anatomy（等轴测精密矢量）
-- **数据源**：`clock`（眼镜本地时钟驱动实时动画，零网络依赖）
+- **数据源**：`clock` (`clock`)
 - **默认尺寸**：`0.64 × 0.58 m`
-- **作者**：EazyLee30
+- **版本**：`v1.0.0`
+- **作者**：SpatialDock
+- **标签**：`#anatomy` `#holiday` `#clockwork` `#builtin`

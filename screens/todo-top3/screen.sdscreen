@@ -5,19 +5,61 @@
   "author": "EazyLee30",
   "version": "1.0.0",
   "description": "最先要做的三件事",
-  "tags": ["todo"],
-  "size": { "widthM": 0.6, "heightM": 0.3 },
-  "sources": { "todos": { "type": "todos" } },
+  "tags": [
+    "todo"
+  ],
+  "size": {
+    "widthM": 0.6,
+    "heightM": 0.3
+  },
+  "sources": {
+    "todos": {
+      "type": "todos"
+    }
+  },
   "root": {
-    "type": "column", "gap": 4, "children": [
-      { "type": "row", "children": [
-        { "type": "icon", "icon": "todo" },
-        { "type": "text", "text": "TODO", "size": 12, "tone": "g72" }
-      ] },
-      { "type": "divider" },
-      { "type": "text", "text": "1. {{todos.0.title | truncate:16}}", "size": 12, "tone": "g100", "visibleIf": "{{todos.0.title}}" },
-      { "type": "text", "text": "2. {{todos.1.title | truncate:16}}", "size": 12, "tone": "g72", "visibleIf": "{{todos.1.title}}" },
-      { "type": "text", "text": "3. {{todos.2.title | truncate:16}}", "size": 12, "tone": "g48", "visibleIf": "{{todos.2.title}}" }
+    "type": "column",
+    "gap": 4,
+    "children": [
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "icon",
+            "icon": "todo"
+          },
+          {
+            "type": "text",
+            "text": "TODO",
+            "size": 12,
+            "tone": "g72"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "1. {{todos.0.title | truncate:16}}",
+        "size": 12,
+        "tone": "g100",
+        "visibleIf": "{{todos.0.title}}"
+      },
+      {
+        "type": "text",
+        "text": "2. {{todos.1.title | truncate:16}}",
+        "size": 12,
+        "tone": "g72",
+        "visibleIf": "{{todos.1.title}}"
+      },
+      {
+        "type": "text",
+        "text": "3. {{todos.2.title | truncate:16}}",
+        "size": 12,
+        "tone": "g48",
+        "visibleIf": "{{todos.2.title}}"
+      }
     ]
   }
 }

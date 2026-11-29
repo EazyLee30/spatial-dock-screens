@@ -2,14 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "xmas-tree-voxel",
   "name": "像素圣诞树",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "Sprite-Stacking 3D 切片堆叠像素圣诞树，支持旋转与彩灯闪烁",
   "tags": [
     "decor",
     "sprite-stack",
     "xmas",
-    "craft"
+    "builtin"
   ],
   "size": {
     "widthM": 0.56,

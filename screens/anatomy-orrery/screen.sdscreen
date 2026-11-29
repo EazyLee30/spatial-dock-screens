@@ -2,14 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "anatomy-orrery",
   "name": "精密浑天仪",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "桌面发条浑天仪：三层同轴齿轮组驱动水星、地月与土星光环谐波公转",
   "tags": [
     "anatomy",
     "orrery",
     "astronomy",
-    "craft"
+    "builtin"
   ],
   "size": {
     "widthM": 0.64,

@@ -2,14 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "anatomy-metronome",
   "name": "机械节拍摆仪",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "等轴测机械擒纵节拍摆仪，滑动配重实时调节摆频与节拍脉动",
   "tags": [
     "anatomy",
     "metronome",
     "kinetic",
-    "craft"
+    "builtin"
   ],
   "size": {
     "widthM": 0.56,

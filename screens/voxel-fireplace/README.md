@@ -4,7 +4,8 @@
 
 ![像素暖炉篝火](preview.png)
 
-- **视觉工艺**：Sprite-Stacking（24×24×24 动态火焰切片）
-- **数据源**：`clock`（眼镜本地时钟驱动实时动画，零网络依赖）
+- **数据源**：`clock` (`clock`)
 - **默认尺寸**：`0.6 × 0.48 m`
-- **作者**：EazyLee30
+- **版本**：`v1.0.0`
+- **作者**：SpatialDock
+- **标签**：`#voxel` `#sprite-stack` `#cozy` `#fireplace`

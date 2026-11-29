@@ -2,14 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "xmas-tree-anatomy",
   "name": "精密机械圣诞树",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "四层精密车削金属圣诞树仪：蜗轮转盘、发光五角星顶饰与相位转速表",
   "tags": [
     "anatomy",
     "holiday",
     "clockwork",
-    "craft"
+    "builtin"
   ],
   "size": {
     "widthM": 0.64,

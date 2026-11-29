@@ -2,14 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "voxel-snowman",
   "name": "像素堆叠雪人",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "Sprite-Stacking 3D 旋转像素雪人与飘雪摆件",
   "tags": [
     "decor",
     "sprite-stack",
     "fun",
-    "craft"
+    "builtin"
   ],
   "size": {
     "widthM": 0.52,

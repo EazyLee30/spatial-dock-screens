@@ -2,15 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "voxel-fireplace",
   "name": "像素暖炉篝火",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "3D体素堆叠像素篝火暖炉，石环、交叉木柴与摇曳火星实时旋转",
   "tags": [
     "voxel",
     "sprite-stack",
     "cozy",
-    "fireplace",
-    "craft"
+    "fireplace"
   ],
   "size": {
     "widthM": 0.6,

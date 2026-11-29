@@ -1,0 +1,43 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "weather-window",
+  "name": "模拟天气窗",
+  "author": "SpatialDock",
+  "version": "1.0.0",
+  "description": "独立空间建筑模拟窗（十字格窗 / 拱形天窗 / 落地宽窗），呈现纯 2D 窗外天象与雨雪光影",
+  "tags": [
+    "weather",
+    "window",
+    "builtin"
+  ],
+  "size": {
+    "widthM": 0.86,
+    "heightM": 0.48
+  },
+  "sources": {
+    "weather": {
+      "type": "weather"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "children": [
+      {
+        "type": "text",
+        "text": "{{weather.tempC | round}}°",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{weather.city}} · {{weather.textZh}}",
+        "size": 12,
+        "tone": "g72"
+      }
+    ]
+  }
+}

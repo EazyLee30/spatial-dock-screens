@@ -2,14 +2,14 @@
   "format": "spatialdock.screen/1",
   "id": "anatomy-musicbox",
   "name": "机械雪球八音盒",
-  "author": "EazyLee30",
+  "author": "SpatialDock",
   "version": "1.0.0",
   "description": "等轴测发条八音盒与齿轮联动微缩雪球转台，针筒拨齿同步律动",
   "tags": [
     "anatomy",
     "musicbox",
     "kinetic",
-    "craft"
+    "builtin"
   ],
   "size": {
     "widthM": 0.62,

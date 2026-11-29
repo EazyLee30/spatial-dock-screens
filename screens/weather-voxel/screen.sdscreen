@@ -1,0 +1,51 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "weather-voxel",
+  "name": "3D 体素天气",
+  "author": "SpatialDock",
+  "version": "1.0.0",
+  "description": "独立 Sprite-Stacking 3D 体素气象雕塑，支持头部视差旋转与雨雪雷暴粒子",
+  "tags": [
+    "weather",
+    "3d",
+    "sprite-stack",
+    "builtin"
+  ],
+  "size": {
+    "widthM": 0.56,
+    "heightM": 0.5
+  },
+  "sources": {
+    "weather": {
+      "type": "weather"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "{{weather.tempC | round}}°",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{weather.city}} · {{weather.textZh}}",
+        "size": 12,
+        "tone": "g72"
+      },
+      {
+        "type": "text",
+        "text": "3D VOXEL WEATHER",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}
