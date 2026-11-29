@@ -1,0 +1,41 @@
+[
+  {
+    "id": "system-glance",
+    "name": "系统一览",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "CPU、内存与网络",
+    "tags": [
+      "system"
+    ],
+    "sha256": "304ff09a82d3bd9007e59e0accc42d760587bd1e58092948c6cfb6b51f8e9201",
+    "path": "screens/system-glance/screen.sdscreen",
+    "preview": "screens/system-glance/preview.png"
+  },
+  {
+    "id": "todo-top3",
+    "name": "待办前三",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "最先要做的三件事",
+    "tags": [
+      "todo"
+    ],
+    "sha256": "f9d0ec6b4d035acc35a0f4885087f3f91c79f9301aabc9ee79495d12b7272c17",
+    "path": "screens/todo-top3/screen.sdscreen",
+    "preview": "screens/todo-top3/preview.png"
+  },
+  {
+    "id": "weather-strip",
+    "name": "天气条",
+    "author": "EazyLee30",
+    "version": "1.0.0",
+    "description": "当前城市温度与 6 小时走势",
+    "tags": [
+      "weather"
+    ],
+    "sha256": "bc1e0c9404c1bfa8007567a80e70bd748191ab857698f9c880e1c183a81b130e",
+    "path": "screens/weather-strip/screen.sdscreen",
+    "preview": "screens/weather-strip/preview.png"
+  }
+]

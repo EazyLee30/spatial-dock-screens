@@ -1,0 +1,51 @@
+name: validate
+
+on:
+  pull_request:
+    paths: ["screens/**", ".github/workflows/validate.yml"]
+  push:
+    branches: [main]
+    paths: ["screens/**", ".github/workflows/validate.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download validator
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download validator-latest \
+            --repo EazyLee30/spatial-dock-panel \
+            --pattern 'sdscreen-validate-linux-x86_64' \
+            --dir tools
+          chmod +x tools/sdscreen-validate-linux-x86_64
+
+      - name: Check every screen has a preview and README
+        run: |
+          missing=0
+          for dir in screens/*/; do
+            for f in screen.sdscreen preview.png README.md; do
+              if [ ! -f "$dir$f" ]; then echo "::error file=$dir$f::missing $f"; missing=1; fi
+            done
+          done
+          exit $missing
+
+      - name: Validate screens and build index
+        run: tools/sdscreen-validate-linux-x86_64 --index . > index.json.new
+
+      - name: Publish index.json
+        if: github.event_name == 'push'
+        run: |
+          mv index.json.new index.json
+          if git diff --quiet -- index.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "index: rebuild from screens/"
+          git push

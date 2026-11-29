@@ -1,0 +1,24 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "weather-strip",
+  "name": "天气条",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "当前城市温度与 6 小时走势",
+  "tags": ["weather"],
+  "size": { "widthM": 0.9, "heightM": 0.22 },
+  "sources": {
+    "wx": {
+      "type": "http",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=31.23&longitude=121.47&current=temperature_2m&hourly=temperature_2m&forecast_hours=6",
+      "intervalSecs": 600,
+      "headers": { "Accept": "application/json" }
+    }
+  },
+  "root": {
+    "type": "row", "gap": 8, "children": [
+      { "type": "text", "text": "{{wx.current.temperature_2m}}°", "size": 24, "tone": "g100" },
+      { "type": "spark", "values": "{{wx.hourly.temperature_2m}}", "flex": 1 }
+    ]
+  }
+}
