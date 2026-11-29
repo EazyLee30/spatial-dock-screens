@@ -1,0 +1,51 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "xmas-tree-anatomy",
+  "name": "精密机械圣诞树",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "四层精密车削金属圣诞树仪：蜗轮转盘、发光五角星顶饰与相位转速表",
+  "tags": [
+    "anatomy",
+    "holiday",
+    "clockwork",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.64,
+    "heightM": 0.58
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "ANATOMY · 精密机械圣诞树",
+        "size": 10,
+        "tone": "g48"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}} · TIERS 4",
+        "size": 12,
+        "tone": "g72"
+      }
+    ]
+  }
+}

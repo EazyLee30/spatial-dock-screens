@@ -1,0 +1,51 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "xmas-tree-voxel",
+  "name": "像素圣诞树",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "Sprite-Stacking 3D 切片堆叠像素圣诞树，支持旋转与彩灯闪烁",
+  "tags": [
+    "decor",
+    "sprite-stack",
+    "xmas",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.56,
+    "heightM": 0.56
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "VOXEL TREE",
+        "size": 12,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}} · SPRITE STACK",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}

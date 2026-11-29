@@ -1,0 +1,75 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "voxel-desk-cat",
+  "name": "像素招财桌宠",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "3D体素堆叠招财三花桌宠猫，坐垫、招财爪、金铃铛与翘尾实时旋转",
+  "tags": [
+    "voxel",
+    "sprite-stack",
+    "cozy",
+    "cat",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.52,
+    "heightM": 0.52
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "row",
+        "gap": 8,
+        "align": "center",
+        "children": [
+          {
+            "type": "text",
+            "text": "3D STACK",
+            "size": 10,
+            "tone": "g48"
+          },
+          {
+            "type": "spacer",
+            "flex": 1
+          },
+          {
+            "type": "text",
+            "text": "VOXEL NEKO",
+            "size": 10,
+            "tone": "g72"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "像素招财桌宠 · 26L",
+        "size": 12,
+        "tone": "g72"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}}",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}

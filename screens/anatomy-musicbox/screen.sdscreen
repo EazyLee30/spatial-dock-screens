@@ -1,0 +1,68 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "anatomy-musicbox",
+  "name": "机械雪球八音盒",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "等轴测发条八音盒与齿轮联动微缩雪球转台，针筒拨齿同步律动",
+  "tags": [
+    "anatomy",
+    "musicbox",
+    "kinetic",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.62,
+    "heightM": 0.56
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "row",
+        "gap": 6,
+        "align": "center",
+        "children": [
+          {
+            "type": "text",
+            "text": "AN·04",
+            "size": 10,
+            "tone": "g48"
+          },
+          {
+            "type": "spacer",
+            "flex": 1
+          },
+          {
+            "type": "text",
+            "text": "机械雪球八音盒",
+            "size": 10,
+            "tone": "g72"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "108 BPM · BAR 1.1 · {{clock.date}} {{clock.weekday}}",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}

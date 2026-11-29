@@ -1,0 +1,75 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "voxel-fireplace",
+  "name": "像素暖炉篝火",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "3D体素堆叠像素篝火暖炉，石环、交叉木柴与摇曳火星实时旋转",
+  "tags": [
+    "voxel",
+    "sprite-stack",
+    "cozy",
+    "fireplace",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.6,
+    "heightM": 0.48
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "row",
+        "gap": 8,
+        "align": "center",
+        "children": [
+          {
+            "type": "text",
+            "text": "3D STACK",
+            "size": 10,
+            "tone": "g48"
+          },
+          {
+            "type": "spacer",
+            "flex": 1
+          },
+          {
+            "type": "text",
+            "text": "VOXEL HEARTH",
+            "size": 10,
+            "tone": "g72"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "像素暖炉篝火 · 24L",
+        "size": 12,
+        "tone": "g72"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}}",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "anatomy-metronome",
+  "name": "机械节拍摆仪",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "等轴测机械擒纵节拍摆仪，滑动配重实时调节摆频与节拍脉动",
+  "tags": [
+    "anatomy",
+    "metronome",
+    "kinetic",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.56,
+    "heightM": 0.56
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "row",
+        "gap": 6,
+        "align": "center",
+        "children": [
+          {
+            "type": "text",
+            "text": "AN·03",
+            "size": 10,
+            "tone": "g48"
+          },
+          {
+            "type": "spacer",
+            "flex": 1
+          },
+          {
+            "type": "text",
+            "text": "机械节拍摆仪",
+            "size": 10,
+            "tone": "g72"
+          }
+        ]
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "96 BPM · 625ms · {{clock.date}} {{clock.weekday}}",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}

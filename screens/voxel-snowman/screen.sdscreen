@@ -1,0 +1,51 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "voxel-snowman",
+  "name": "像素堆叠雪人",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "Sprite-Stacking 3D 旋转像素雪人与飘雪摆件",
+  "tags": [
+    "decor",
+    "sprite-stack",
+    "fun",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.52,
+    "heightM": 0.52
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "VOXEL SNOWMAN",
+        "size": 12,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}} · SPRITE STACK",
+        "size": 10,
+        "tone": "g48"
+      }
+    ]
+  }
+}

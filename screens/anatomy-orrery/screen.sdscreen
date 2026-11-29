@@ -1,0 +1,51 @@
+{
+  "format": "spatialdock.screen/1",
+  "id": "anatomy-orrery",
+  "name": "精密浑天仪",
+  "author": "EazyLee30",
+  "version": "1.0.0",
+  "description": "桌面发条浑天仪：三层同轴齿轮组驱动水星、地月与土星光环谐波公转",
+  "tags": [
+    "anatomy",
+    "orrery",
+    "astronomy",
+    "craft"
+  ],
+  "size": {
+    "widthM": 0.64,
+    "heightM": 0.54
+  },
+  "sources": {
+    "clock": {
+      "type": "clock"
+    }
+  },
+  "root": {
+    "type": "column",
+    "gap": 6,
+    "align": "center",
+    "children": [
+      {
+        "type": "text",
+        "text": "ANATOMY · 精密浑天仪",
+        "size": 10,
+        "tone": "g48"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.hh}}:{{clock.mm}}",
+        "size": 24,
+        "tone": "g100"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "type": "text",
+        "text": "{{clock.date}} {{clock.weekday}} · GEAR 1:4.15",
+        "size": 12,
+        "tone": "g72"
+      }
+    ]
+  }
+}
